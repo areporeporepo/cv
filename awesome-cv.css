@@ -1,0 +1,37 @@
+@page { size: letter; margin: 1.3cm 1.5cm; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 8.8pt; line-height: 1.4; color: #333;
+}
+:root { --accent: #9d2235; --gray: #767676; --dark: #2b2b2b; }
+
+/* ---- header ---- */
+.name { text-align: center; font-size: 30pt; font-weight: 300; color: var(--dark); letter-spacing: 1px; margin-bottom: 2px; }
+.name b { font-weight: 700; }
+.subtitle { text-align: center; font-variant: small-caps; letter-spacing: 1.5px; font-size: 8.5pt; color: var(--accent); margin-bottom: 4px; }
+.address { text-align: center; font-style: italic; font-size: 8.2pt; color: var(--gray); margin-bottom: 2px; }
+.contact { text-align: center; font-size: 8.2pt; color: #444; margin-bottom: 4px; }
+.contact a { color: #444; text-decoration: none; }
+.contact .sep { color: var(--accent); margin: 0 5px; }
+
+/* ---- section headers ---- */
+h2 { display: flex; align-items: center; font-size: 13pt; font-weight: 700; color: var(--accent);
+     margin: 11px 0 5px 0; white-space: nowrap; }
+h2::after { content: ""; flex: 1; height: 1px; background: #c9c9c9; margin-left: 10px; }
+
+/* ---- entries ---- */
+.entry { margin-bottom: 6px; }
+.row { display: flex; justify-content: space-between; align-items: baseline; }
+.title { font-weight: 700; color: var(--dark); font-size: 9.4pt; }
+.loc { font-style: italic; color: var(--accent); font-size: 8.6pt; }
+.subh { font-variant: small-caps; letter-spacing: 0.5px; color: var(--gray); font-size: 8.6pt; }
+.date { font-style: italic; color: var(--gray); font-size: 8.6pt; }
+ul { margin: 2px 0 2px 16px; }
+li { margin: 1px 0; }
+.summary { text-align: justify; margin: 2px 0; }
+.skline { margin: 1.5px 0; }
+.skline b { color: var(--dark); }
+em { color: var(--gray); }
+strong { color: var(--dark); }
+a { color: var(--accent); text-decoration: none; }
